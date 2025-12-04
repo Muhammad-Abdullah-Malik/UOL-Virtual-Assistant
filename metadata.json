@@ -1,0 +1,13 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "num_documents": 6574,
+  "source_stats": {
+    "admission_dataset": 1065,
+    "erp": 972,
+    "exam": 2474,
+    "osa": 1011,
+    "transport": 1052
+  },
+  "created_at": "2025-05-29T16:56:17.351207"
+}
